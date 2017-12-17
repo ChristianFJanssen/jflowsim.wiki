@@ -4,16 +4,16 @@ Welcome to the jflowsim wiki!
 
 Clone the repository:
 
-git clone https://github.com/ChristianFJanssen/jflowsim.git
+`git clone https://github.com/ChristianFJanssen/jflowsim.git`
 
 Change into the source directory:
 
-cd jflowsim/src
+`cd jflowsim/src
 
 Compile the source:
 
-javac jflowsim/Program.java
+`javac jflowsim/Program.java
 
 Run jFlowSim:
 
-java jflowsim.Program
+`java jflowsim.Program
